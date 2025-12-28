@@ -1,0 +1,127 @@
+/* Donut Chart Styling */
+.donut-chart-card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 5px auto;
+  opacity: 1;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.donut-chart-card h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.donut-chart-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.donut-chart-wrapper {
+  flex: 1;
+  max-width: 200px;
+  height: 150px;
+}
+
+.ratio-display {
+  flex: 1;
+  text-align: center;
+}
+
+.ratio-value {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.ratio-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.ratio-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ratio-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.ratio-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Bar Chart Styling */
+.bar-chart-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.bar-chart-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.dashboard-actions {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.large-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.large-btn:hover {
+  background: #0056b3;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

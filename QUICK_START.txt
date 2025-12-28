@@ -1,0 +1,23 @@
+ENERGIZER WW KIOSK - QUICK START
+
+Windows 10 Deployment (3 Simple Steps)
+
+1. COPY
+   Copy this "fresh" folder to your Windows 10 computer
+   
+2. SETUP  
+   Right-click "SETUP_KIOSK.bat" → Run as administrator
+   Wait for completion (downloads Node.js + dependencies)
+   
+3. USE
+   Desktop shortcuts created:
+   - "Start Energizer WW Kiosk" 
+   - "Stop Energizer WW Kiosk"
+
+IMPORTANT:
+- Must run SETUP as administrator
+- Internet required for first setup
+- Kiosk runs in fullscreen mode
+- Use desktop shortcuts to control
+
+For detailed instructions, see README.txt

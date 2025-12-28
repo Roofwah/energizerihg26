@@ -1,0 +1,220 @@
+
+{
+  "interior": {
+    "name": "Interior Products",
+    "products": [
+      {
+        "id": "int-001",
+        "name": "Armor All Multi-Purpose Cleaner 500mL",
+        "image": "/products/mpc.jpg",
+        "description": "Professional interior cleaning solution for all surfaces",
+        "price": "$24.99"
+      },
+      {
+        "id": "int-002",
+        "name": "Armor All Ultra Shield Detailer Interior Protectant 500ml",
+        "image": "/products/mpcu.jpg",
+        "description": "Premium leather care and protection formula",
+        "price": "$19.99"
+      },
+      {
+        "id": "int-003",
+        "name": "Armor All Carpet And Upholstery Foam Cleaner w/Brushcap 500g",
+        "image": "/products/carpet.jpg",
+        "description": "UV-resistant dashboard protection and shine",
+        "price": "$16.99"
+      },
+      {
+        "id": "int-004",
+        "name": "Armor All Protectant 500mLprotect",
+        "image": "/products/protect.jpg",
+        "description": "Deep cleaning solution for upholstery and carpets",
+        "price": "$22.99"
+      }
+    ]
+  },
+  "wash & prep": {
+    "name": "Wash & Prep Products",
+    "products": [
+      {
+        "id": "wash-001",
+        "name": "Armor All Car Wash 1 Litre",
+        "image": "/products/carwash1l.jpg",
+        "description": "descrioption",
+        "price": "$18.99"
+      },
+      {
+        "id": "wash-002",
+        "name": "Armor All Ultra Shine Wash & Wax 1.25 Litre",
+        "image": "/products/wwu.jpg",
+        "description": "Professional paint decontamination system",
+        "price": "$34.99"
+      },
+      {
+        "id": "wash-003",
+        "name": "Armor All Snow Foam Car Wash 1 Litre",
+        "image": "/products/snow.jpg",
+        "description": "Advanced iron particle removal solution",
+        "price": "$28.99"
+      },
+      {
+        "id": "wash-004",
+        "name": "Armor All Super Heavy Duty Wash 1.25 Litre",
+        "image": "/products/whd.jpg",
+        "description": "High-foaming pre-wash treatment",
+        "price": "$21.99"
+      }
+    ]
+  },
+  "wax & shine": {
+    "name": "Wax & Shine Products",
+    "products": [
+      {
+        "id": "wax-001",
+        "name": "Carnauba Wax",
+        "image": "/products/carnauba-wax.jpg",
+        "description": "Premium natural carnauba wax protection",
+        "price": "$39.99"
+      },
+      {
+        "id": "wax-002",
+        "name": "Synthetic Sealant",
+        "image": "/products/synthetic-sealant.jpg",
+        "description": "Long-lasting synthetic protection",
+        "price": "$44.99"
+      },
+      {
+        "id": "wax-003",
+        "name": "Quick Detailer",
+        "image": "/products/quick-detailer.jpg",
+        "description": "Fast wax boost and shine enhancement",
+        "price": "$14.99"
+      },
+      {
+        "id": "wax-004",
+        "name": "Wax Applicator Kit",
+        "image": "/products/wax-applicator-kit.jpg",
+        "description": "Professional wax application tools",
+        "price": "$19.99"
+      }
+    ]
+  },
+  "wheel & tyre": {
+    "name": "Wheel & Tyre Products",
+    "products": [
+      {
+        "id": "wheel-001",
+        "name": "Armor All Extreme Wheel & Tyre Cleaner 500mL",
+        "image": "/products/wheeltyre.jpg",
+        "description": "Bundle products",
+        "price": "$26.99"
+      },
+      {
+        "id": "wheel-002",
+        "name": "Armor All Ultra Shield Wheel & Tyre Cleaner 500mL",
+        "image": "/products/wheeltyreu.jpg",
+        "description": "New product",
+        "price": "$16.99"
+      },
+      {
+        "id": "wheel-003",
+        "name": "Armor All Tyre Foam 500g",
+        "image": "/products/tyrefoam.jpg",
+        "description": "Strong in NSW",
+        "price": "$24.99"
+      },
+      {
+        "id": "wheel-004",
+        "name": "Armor All Extreme Tyre Shine 350g",
+        "image": "/products/tyreshine.jpg",
+        "description": "New packaging",
+        "price": "$29.99"
+      }
+    ]
+  },
+  "ultra shield": {
+    "name": "Ultra Shield Products",
+    "products": [
+      {
+        "id": "shield-001",
+        "name": "Paint Protection Film",
+        "image": "/products/paint-protection-film.jpg",
+        "description": "Advanced paint protection system",
+        "price": "$299.99"
+      },
+      {
+        "id": "shield-002",
+        "name": "Ceramic Coating",
+        "image": "/products/ceramic-coating.jpg",
+        "description": "9H hardness ceramic protection",
+        "price": "$199.99"
+      },
+      {
+        "id": "shield-003",
+        "name": "Glass Coating",
+        "image": "/products/glass-coating.jpg",
+        "description": "Hydrophobic glass protection",
+        "price": "$89.99"
+      },
+      {
+        "id": "shield-004",
+        "name": "Trim Protection",
+        "image": "/products/trim-protection.jpg",
+        "description": "UV-resistant trim coating",
+        "price": "$34.99"
+      }
+    ]
+  },
+  "ceramics": {
+    "name": "Ceramic Products",
+    "products": [
+      {
+        "id": "ceramic-001",
+        "name": "Ceramic Coating Pro",
+        "image": "/products/ceramic-coating-pro.jpg",
+        "description": "Professional grade ceramic protection",
+        "price": "$399.99"
+      },
+      {
+        "id": "ceramic-002",
+        "name": "Ceramic Boost",
+        "image": "/products/ceramic-boost.jpg",
+        "description": "Ceramic coating maintenance solution",
+        "price": "$49.99"
+      },
+      {
+        "id": "ceramic-003",
+        "name": "Ceramic Wash",
+        "image": "/products/ceramic-wash.jpg",
+        "description": "Ceramic-safe car wash shampoo",
+        "price": "$32.99"
+      },
+      {
+        "id": "ceramic-004",
+        "name": "Ceramic Detailer",
+        "image": "/products/ceramic-detailer.jpg",
+        "description": "Quick ceramic enhancement spray",
+        "price": "$24.99"
+      }
+    ]
+  },
+  "default": {
+    "name": "Recommended Products",
+    "products": [
+      {
+        "id": "default-001",
+        "name": "Premium Car Care Kit",
+        "image": "/products/car-care-kit.jpg",
+        "description": "Complete car care solution",
+        "price": "$89.99"
+      },
+      {
+        "id": "default-002",
+        "name": "Professional Detail Kit",
+        "image": "/products/detail-kit.jpg",
+        "description": "Professional detailing essentials",
+        "price": "$149.99"
+      }
+    ]
+  }
+} 
